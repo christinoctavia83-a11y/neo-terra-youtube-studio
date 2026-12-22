@@ -1,0 +1,21 @@
+{
+  "name": "neo-terra-youtube-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source local-first YouTube content production studio by Neo Terra",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": ["client"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm run dev --workspace client",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  }
+}
